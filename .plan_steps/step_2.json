@@ -1,0 +1,9 @@
+{
+  "id": "step_2",
+  "title": "Implement changes",
+  "description": "Apply code changes in the workspace according to the plan.",
+  "agent": "coder",
+  "inputs": {
+    "goal": "verification: plan once + local execution"
+  }
+}

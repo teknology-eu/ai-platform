@@ -1,0 +1,10 @@
+{
+  "id": "step_1",
+  "title": "Analyze goal",
+  "description": "Understand requirements, constraints, and expected outputs.",
+  "agent": "planner",
+  "inputs": {
+    "goal": "verification: plan once + local execution",
+    "context": {}
+  }
+}

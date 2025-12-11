@@ -1,0 +1,9 @@
+{
+  "id": "step_3",
+  "title": "Summarize",
+  "description": "Provide a concise summary of what was changed and why.",
+  "agent": "planner",
+  "inputs": {
+    "goal": "verification: plan once + local execution"
+  }
+}

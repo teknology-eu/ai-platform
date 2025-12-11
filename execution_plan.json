@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "goal": "verification: plan once + local execution",
+  "planner": {
+    "name": "planner",
+    "provider": ""
+  },
+  "actions": [
+    {
+      "type": "write_file",
+      "path": ".plan_steps/step_1.json",
+      "content": "{\n  \"id\": \"step_1\",\n  \"title\": \"Analyze goal\",\n  \"description\": \"Understand requirements, constraints, and expected outputs.\",\n  \"agent\": \"planner\",\n  \"inputs\": {\n    \"goal\": \"verification: plan once + local execution\",\n    \"context\": {}\n  }\n}"
+    },
+    {
+      "type": "write_file",
+      "path": ".plan_steps/step_2.json",
+      "content": "{\n  \"id\": \"step_2\",\n  \"title\": \"Implement changes\",\n  \"description\": \"Apply code changes in the workspace according to the plan.\",\n  \"agent\": \"coder\",\n  \"inputs\": {\n    \"goal\": \"verification: plan once + local execution\"\n  }\n}"
+    },
+    {
+      "type": "write_file",
+      "path": ".plan_steps/step_3.json",
+      "content": "{\n  \"id\": \"step_3\",\n  \"title\": \"Summarize\",\n  \"description\": \"Provide a concise summary of what was changed and why.\",\n  \"agent\": \"planner\",\n  \"inputs\": {\n    \"goal\": \"verification: plan once + local execution\"\n  }\n}"
+    }
+  ]
+}
